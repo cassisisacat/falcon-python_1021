@@ -1,4 +1,4 @@
-FROM python:3.10-slim
+FROM python:3.15.3-slim
 LABEL org.opencontainers.image.authors="Falcon Framework Maintainers"
 
 RUN pip install --upgrade pip
